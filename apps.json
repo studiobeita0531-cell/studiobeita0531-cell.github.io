@@ -2,6 +2,13 @@
   "_comment": "Read by the Studio Beita apps to show the author's other works. One entry per released app: id, title, icon (192px square under apps/), ios / android (the store page; leave out a store where the app is not released).",
   "apps": [
     {
+      "id": "cat-cafe-escape",
+      "title": "おしゃれな猫カフェからの脱出",
+      "icon": "apps/cat-cafe-escape.webp",
+      "ios": "https://apps.apple.com/jp/app/id6828910430",
+      "android": "https://play.google.com/store/apps/details?id=com.studiobeita.catcafeescape"
+    },
+    {
       "id": "plant-lab-escape",
       "title": "植物研究室からの脱出",
       "icon": "apps/plant-lab-escape.webp",
