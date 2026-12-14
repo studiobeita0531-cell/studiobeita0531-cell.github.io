@@ -3,36 +3,139 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>studiobeita</title>
+  <title>Studio Beita</title>
+  <meta name="description" content="Studio Beita のアプリ一覧（脱出ゲーム・ツール）">
   <style>
-    body {
-      font-family: -apple-system, sans-serif;
-      max-width: 600px;
-      margin: 40px auto;
-      padding: 0 20px;
-      color: #333;
+    :root { --accent: #E8845C; --text: #333; --sub: #777; --line: #eee; --bg: #fff; --card: #fff8f4; }
+    @media (prefers-color-scheme: dark) {
+      :root { --text: #eee; --sub: #aaa; --line: #333; --bg: #1b1b1b; --card: #262220; }
     }
-    h1 { color: #E8845C; }
-    h2 { border-bottom: 1px solid #eee; padding-bottom: 8px; }
-    a { color: #E8845C; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", sans-serif;
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 40px 16px 60px;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    h1 { color: var(--accent); margin: 0 0 4px; font-size: 28px; }
+    .lead { color: var(--sub); margin: 0 0 32px; font-size: 14px; }
+    h2 { border-bottom: 1px solid var(--line); padding-bottom: 8px; margin: 36px 0 12px; font-size: 18px; }
+    a { color: var(--accent); }
+    ul.apps { list-style: none; margin: 0; padding: 0; }
+    ul.apps li {
+      display: flex; gap: 14px; align-items: center;
+      padding: 12px; margin-bottom: 10px;
+      background: var(--card); border-radius: 14px;
+    }
+    ul.apps img { width: 64px; height: 64px; border-radius: 14px; flex: none; }
+    .name { font-weight: 700; font-size: 15px; margin: 0 0 4px; }
+    .links { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; margin: 0; }
+    footer { margin-top: 44px; color: var(--sub); font-size: 12px; }
   </style>
 </head>
 <body>
-  <h1>studiobeita</h1>
-  <h2>アプリ一覧</h2>
-  <ul>
-    <li><a href="./support/">今日のご飯 サポートページ</a></li>
+  <h1>Studio Beita</h1>
+  <p class="lead">iPhone・Android のアプリを作っています。</p>
+
+  <h2>脱出ゲーム</h2>
+  <ul class="apps">
+    <li>
+      <img src="apps/cat-cafe-escape.webp" alt="">
+      <div>
+        <p class="name">おしゃれな猫カフェからの脱出</p>
+        <p class="links"><a href="https://apps.apple.com/jp/app/id6828910430">App Store</a><a href="https://play.google.com/store/apps/details?id=com.studiobeita.catcafeescape">Google Play</a><a href="./support/cat-cafe-escape.html">サポート</a></p>
+      </div>
+    </li>
+    <li>
+      <img src="apps/plant-lab-escape.webp" alt="">
+      <div>
+        <p class="name">植物研究室からの脱出</p>
+        <p class="links"><a href="https://apps.apple.com/jp/app/id6835393811">App Store</a><a href="https://play.google.com/store/apps/details?id=com.studiobeita.plantlabescape">Google Play</a><a href="./support/plant-lab-escape.html">サポート</a></p>
+      </div>
+    </li>
+    <li>
+      <img src="apps/time-machine-room-escape.webp" alt="">
+      <div>
+        <p class="name">タイムマシンのある部屋からの脱出</p>
+        <p class="links"><a href="https://apps.apple.com/jp/app/id6827212079">App Store</a><a href="https://play.google.com/store/apps/details?id=com.studiobeita.timemachineroomescape">Google Play</a><a href="./support/time-machine-room-escape.html">サポート</a></p>
+      </div>
+    </li>
+    <li>
+      <img src="apps/tower-mansion-escape.webp" alt="">
+      <div>
+        <p class="name">タワーマンション最上階からの脱出</p>
+        <p class="links"><a href="https://apps.apple.com/jp/app/id6824492703">App Store</a><a href="https://play.google.com/store/apps/details?id=com.studiobeita.towermansionescape">Google Play</a><a href="./support/tower-mansion-escape.html">サポート</a></p>
+      </div>
+    </li>
+    <li>
+      <img src="apps/clock-tower-escape.webp" alt="">
+      <div>
+        <p class="name">時計塔からの脱出</p>
+        <p class="links"><a href="https://apps.apple.com/jp/app/id6822295175">App Store</a><a href="https://play.google.com/store/apps/details?id=com.studiobeita.clocktowerescape">Google Play</a><a href="./support/clock-tower-escape.html">サポート</a></p>
+      </div>
+    </li>
+    <li>
+      <img src="apps/world-cruise-escape.webp" alt="">
+      <div>
+        <p class="name">世界一周豪華客船からの脱出</p>
+        <p class="links"><a href="https://apps.apple.com/jp/app/id6816899973">App Store</a><a href="https://play.google.com/store/apps/details?id=com.studiobeita.cruiseshipescape">Google Play</a><a href="./support/world-cruise-escape.html">サポート</a></p>
+      </div>
+    </li>
+    <li>
+      <img src="apps/small-escape-room.webp" alt="">
+      <div>
+        <p class="name">小さな書斎からの脱出</p>
+        <p class="links"><a href="https://apps.apple.com/jp/app/id6815918200">App Store</a><a href="https://play.google.com/store/apps/details?id=com.studiobeita.smallescaperoom">Google Play</a><a href="./support/small-escape-room.html">サポート</a></p>
+      </div>
+    </li>
   </ul>
-  <ul>
-    <li><a href="./support/trend-weight-simple-diet.html">トレンドウェイト サポートページ</a></li>
+
+  <h2>ツール</h2>
+  <ul class="apps">
+    <li>
+      <img src="icons/ganbaring.webp" alt="">
+      <div>
+        <p class="name">がんばリング</p>
+        <p class="links"><a href="https://apps.apple.com/jp/app/id6841357620">App Store</a><a href="https://play.google.com/store/apps/details?id=com.studiobeita.ganbaring">Google Play</a><a href="./support/ganbaring.html">サポート</a></p>
+      </div>
+    </li>
+    <li>
+      <img src="icons/memo-calc.webp" alt="">
+      <div>
+        <p class="name">計算結果を残して使えるメモ電卓</p>
+        <p class="links"><a href="https://apps.apple.com/jp/app/id6837160783">App Store</a><a href="https://play.google.com/store/apps/details?id=com.studiobeita.memocalc">Google Play</a><a href="./support/memo-calc.html">サポート</a></p>
+      </div>
+    </li>
+    <li>
+      <img src="icons/bosai-stock.webp" alt="">
+      <div>
+        <p class="name">防災ストック</p>
+        <p class="links"><a href="https://apps.apple.com/jp/app/id6820542823">App Store</a><a href="https://play.google.com/store/apps/details?id=com.studiobeita.bosaistock">Google Play</a><a href="./support/bosai-stock.html">サポート</a></p>
+      </div>
+    </li>
+    <li>
+      <img src="icons/trend-weight.webp" alt="">
+      <div>
+        <p class="name">トレンドウェイト</p>
+        <p class="links"><a href="https://apps.apple.com/jp/app/id6761416873">App Store</a><a href="./support/trend-weight-simple-diet.html">サポート</a></p>
+      </div>
+    </li>
+    <li>
+      <img src="icons/kyounogohan.webp" alt="">
+      <div>
+        <p class="name">今日のご飯なに？</p>
+        <p class="links"><a href="https://apps.apple.com/jp/app/id6761329964">App Store</a><a href="./support/">サポート</a></p>
+      </div>
+    </li>
   </ul>
-  <ul>
-    <li><a href="./support/small-escape-room.html">小さな書斎からの脱出 サポートページ</a></li>
-  </ul>
-  <ul>
-    <li><a href="./support/world-cruise-escape.html">世界一周豪華客船からの脱出 サポートページ</a></li>
-  </ul>
+
   <h2>お問い合わせ</h2>
-  <p><a href="https://x.com/studiobeita">@studiobeita</a></p>
+  <p>メール：<a href="mailto:studiobeita0531@gmail.com">studiobeita0531@gmail.com</a><br>
+  X：<a href="https://x.com/studiobeita">@studiobeita</a></p>
+
+  <footer>© 2026 Studio Beita</footer>
 </body>
 </html>
